@@ -83,4 +83,4 @@ pip install pandas numpy scikit-learn matplotlib seaborn
 Launch Jupyter and open P2.ipynb
 
 About the Author
-I am a Data Science student (4.0 GPA) at the University of Oregon and Co-Head Manager for Oregon Men's Basketball. I combine technical analytics with real-world basketball operations experience. This project reflects my interest in using data to understand what actually drives team success.
+I am a Data Science student (4.0 GPA) at the University of Oregon and was the Head Student Manager for Oregon Men's Basketball. I combine technical analytics with real-world basketball operations experience. This project reflects my interest in using data to understand what actually drives team success.
